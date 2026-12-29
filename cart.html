@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Eats</title>
+    <meta name="description" content="Review the dishes and explore our restaurant menu.">
+    <link rel="icon" href="public/imgs/logo.svg">
+    
+</head>
+<body>
+    
+    <a href="#main">Skip to main content</a>
+    <header>
+        <div>
+            <a href="index.html" ><img
+                src="public/imgs/logo.svg"
+                alt="" width="36px"
+                height="36">
+                Alex Eats
+            </a>
+            <div>
+                <nav aria-label="main">
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="restaurants.html">Kichens</a></li>
+                        <li><a href="index.html">Where we deliver </a></li>
+                        <li><a href="about.html">About Us </a></li>
+                    </ul>
+                </nav>
+                <a href="cart.html">Cart 4 </a>
+                <a href="sign_in.html">Sign in</a>
+                <a href="index-ar.html">Arabic</a>
+                <a href="order.html">Order now</a>
+                <nav 
+                aria-label="Main mobile navigation">
+                    <details>
+                        <summary>Menu</summary>
+                        <ul>
+                            <li>Menu</li>
+                            <li>Kitchens Where</li>
+                            <li>We deliver</li>
+                            <li>About Us</li>
+                            <li>Arabic Order</li>
+                            <li>now</li>
+
+
+                        </ul>
+                    </details>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main id="main">
+        <header>
+            <h1>Your cart</h1>
+            <p>
+            Check your dishes, change the quantities
+            and pick your area. Delivery is free 
+            on orders over 400 EGP
+            </p>
+        </header>
+        <div>
+            <section>
+                <h2>Dishes in your cart </h2>
+                <div>
+                    <table>
+                        <caption>Dishes in your cart </caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Dish</th>
+                                <th scope="col">Quantity</th>
+                                <th scope="col">Total</th>
+                                <th scope="col">Remove</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                
+                                <th scope="row"><img src="public/imgs/koshary.svg" alt="" width="56px" height="42px"> <span>Koshary</span> <span>65 EGP each</span></th>
+                                <td>
+                                    <div>
+                                        <button type="button">- Decrease quantity of Koshary large </button>
+                                        <output>2</output>
+                                        <button type="button">+ Increase quantity of Koshary large</button>
+                                    </div>
+                                </td>
+                                <td>130 EGP</td>
+                                <td><button type="button">Remove Koshary large </button></td>
+                            </tr>
+                        
+                        
+                            <tr>
+                                
+                                <th scope="row"><img src="public/imgs/hawawshi.svg" alt="" width="56px" height="42px"> <span>Hawawshi</span> <span>70 EGP each</span></th>
+                                <td>
+                                    <div>
+                                        <button type="button">- Decrease quantity of Hawawshi large </button>
+                                        <output>1</output>
+                                        <button type="button">+ Increase quantity of Hawawshi large</button>
+                                    </div>
+                                </td>
+                                <td>70 EGP</td>
+                                <td><button type="button">Remove Hawawshi large </button></td>
+                            </tr>
+                        
+                        
+                            <tr>
+                                
+                                <th scope="row"><img src="public/imgs/sobia.svg" alt="" width="56px" height="42px"> <span>Sobia</span> <span>30 EGP each</span></th>
+                                <td>
+                                    <div>
+                                        <button type="button">- Decrease quantity of Sobia large </button>
+                                        <output>1</output>
+                                        <button type="button">+ Increase quantity of Sobia large</button>
+                                    </div>
+                                </td>
+                                <td>30 EGP</td>
+                                <td><button type="button">Remove Sobia large </button></td>
+                            </tr>
+                        </tbody>                        
+                    </table>
+                </div>
+                <div>
+                    <h3>Your cart is empty </h3>
+                    <p>Add a dish from the menu to get started. </p>
+                    <a href="menu.html">Browse <menu></menu></a>
+                </div>
+                <div>
+                    <a href="menu.html">Keep shopping</a>
+                    <button type="button">Clear cart</button>
+                </div>
+            </section>
+            <aside>
+                <h2>Order summary </h2>
+                <div>
+                    <label for="">Delivery area </label>
+                    <select name="area">
+                        <option value="raml-station">Raml Station . 20 EGP</option>
+                        <option value="smouha" selected>Smouha . 25 EGP</option>
+                        <option value="elawayed">Elawayed . 30 EGP</option>
+                        <option value="elhadra">Elhadra . 25 EGP</option>
+                        <option value="sporting">Sporting . 25 EGP</option>
+                        <option value="roshdi">Roshdi . 30 EGP</option>
+                        <option value="sidi-gaber">Sidi Gaber . 25 EGP</option>
+                        <option value="ebrahmia">Ebrahmia . 25 EGP</option>
+
+                    </select>
+                </div>
+                <div>
+                    <dl>
+                        <dt>Subtotal</dt>
+                        <dd>230 EGP</dd>
+                        <dt>Delivery <span>Smouha</span> </dt>
+                        <dd>25 EGP</dd>
+                        <dt>Total</dt>
+                        <dd>255 EGP</dd>
+
+                    </dl>
+                </div>
+                <div>
+                    <label for="">Free delivery from 400 EGP <progress value="230" max="400"> 230 of 400 EGP</progress></label>
+                    <p>You are 170 EGP away from free delivery </p>
+                </div>
+                <a href="order.html">Checkout</a>
+                <p>Pay in cash, Vodafone Cash or instapay.</p>
+            </aside>
+        </div>
+
+    </main>
+    <footer>
+        <div>
+            <div>
+                <a href="index.html">img + Alex Eats </a>
+                <p>Food from Alexandria's local kitchens delivered in 30 minutes and paid in EGP.</p>
+            </div>
+            <nav aria-label="explore">
+                <h2>Explore</h2>
+                <ul></ul>
+                <h2>Contact</h2>
+            </nav>
+            <section>
+                <address>
+                    <a href="tel:+201000000000"><bdi dir="ltr">+201000000000</bdi></a>
+                    <a href="mailto:hello@alexeats.example">hello@alexeats.example</a>
+                    <a href="https://wa.me/201000000000">WatsApp us </a>
+                    <p>We cook from <time datetime="09:00">9 AM</time> to <time datetime="01:00">1 AM</time></p>
+                </address>
+            </section>
+            <section>
+                <h2>We deliver to </h2>
+                <ul>
+                    <li>Smouha</li>
+                    <li>Raml-station</li>
+                    <li>Sporting</li>
+                    <li>Ebrahmia</li>
+                    <li>Elhadra</li>
+                    <li>Sidi-gaber</li>
+                    <li>Roshdi</li>
+                    <li>Elawayed</li>
+                </ul>
+            </section>
+        </div>
+        <div>© 2026 Alex Eats . Alexandria, Egypt. A static training sample for the Skills Dynamix FED 101 course.</div>
+    </footer>
+    
+</body>
+</html>
